@@ -82,6 +82,7 @@ let canvasH = 150;
 let winW = window.innerWidth;
 let scale = 0.56;
 let dpr = window.devicePixelRatio || 1;
+let shelfName = 'Taskbar';
 
 let x = winW * 0.65;
 let facingRight = true;
@@ -149,7 +150,7 @@ function randomTarget(minDist = 90) {
 }
 
 const sitStep = (dur) => ({ clip: CLIPS.sitIdle, duration: dur, move: null, pose: 'sitting', status: 'Sitting pretty' });
-const walkStep = (tx) => ({ clip: CLIPS.walk, duration: null, move: { type: 'walk', to: tx }, pose: 'standing', status: 'Strolling along the Taskbar' });
+const walkStep = (tx) => ({ clip: CLIPS.walk, duration: null, move: { type: 'walk', to: tx }, pose: 'standing', status: `Strolling along the ${shelfName}` });
 const runStep = (tx, status = 'Zoomies!') => ({ clip: CLIPS.run, duration: null, move: { type: 'run', to: tx }, pose: 'standing', status });
 
 function transition(target) {
@@ -595,6 +596,7 @@ window.petAPI.getInitialConfig().then((cfg) => {
   winW = cfg.width || window.innerWidth;
   scale = cfg.spriteScale || 0.56;
   dpr = cfg.scaleFactor || window.devicePixelRatio || 1;
+  shelfName = cfg.platform === 'darwin' ? 'Dock' : 'Taskbar';
   x = winW * 0.68;
   applyLayout();
   queue = [sitStep(3.5)];

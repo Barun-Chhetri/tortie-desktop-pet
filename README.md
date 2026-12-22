@@ -1,31 +1,32 @@
 # Tortie Desktop Pet 🐾
 
-A cute tortoiseshell cat who hangs out right above your Windows Taskbar on your Lenovo laptop!
+A cute tortoiseshell cat who hangs out right above your **Windows Taskbar** or **macOS Dock**!
 
 She walks, zooms, sits, blinks, bleps, grooms her paw, stretches, loafs, curls up to nap (with floating *zZz*'s), purrs when you hover over her, and waves hello when you come back to your laptop.
 
 ---
 
-## How to Download & Open (Windows 10 / 11)
+## Download & Open on Windows (10 / 11)
 
 No installing required — it's a single portable app!
 
-### Step 1: Download the app
-Click the direct download link your friend sent you (it ends in `TortieDesktopPet.exe`), and wait for it to finish downloading to your **Downloads** folder.
+1. Download **`TortieDesktopPet.exe`** from the [Latest Release](https://github.com/Barun-Chhetri/tortie-desktop-pet/releases/latest/download/TortieDesktopPet.exe).
+2. Double-click **`TortieDesktopPet.exe`**.
+3. **First time only (Windows SmartScreen):** Because this is a homemade app without a paid Microsoft developer certificate, Windows may show **"Windows protected your PC"**. Click **`More info`** → **`Run anyway`**.
 
-### Step 2: Open it
-Double-click **`TortieDesktopPet.exe`**.
+> **Tip:** Move `TortieDesktopPet.exe` out of Downloads onto your Desktop or Documents folder so it's easy to find later.
 
-### Step 3: Bypass the Windows SmartScreen Warning (First Time Only)
-Because this is a tiny homemade pet app without a paid Microsoft developer certificate, Windows may show a blue popup that says **"Windows protected your PC"**. That is completely normal for personal indie apps!
+---
 
-To open it safely:
-1. Click **`More info`** (small underlined text under the message).
-2. Click the **`Run anyway`** button that appears at the bottom right.
+## Download & Open on macOS (Monterey 12+)
 
-That's it! Tortie will drop right onto the top of your Taskbar and wave hello!
+Pinned to Electron `43.x` so it runs cleanly on **macOS Monterey 12.7.6+** (including Early 2015 Intel MacBook Pros) as well as Apple Silicon Macs.
 
-> **Tip:** Want to keep her easily accessible? Move `TortieDesktopPet.exe` out of Downloads onto your Desktop or Documents folder.
+1. Download the right `.dmg`:
+   - **Intel Mac (`x64`):** [`TortieDesktopPet-mac-x64.dmg`](https://github.com/Barun-Chhetri/tortie-desktop-pet/releases/latest/download/TortieDesktopPet-mac-x64.dmg)
+   - **Apple Silicon Mac (`arm64` / M1–M4):** [`TortieDesktopPet-mac-arm64.dmg`](https://github.com/Barun-Chhetri/tortie-desktop-pet/releases/latest/download/TortieDesktopPet-mac-arm64.dmg)
+2. Open the `.dmg` and drag **Tortie Desktop Pet** into **Applications**.
+3. **First time only (macOS Gatekeeper):** Because the app is unsigned, right-click **Tortie Desktop Pet** in Applications → **Open** → click **Open** in the popup. (Or allow it under **System Preferences → Security & Privacy → General → Open Anyway**.)
 
 ---
 
@@ -61,15 +62,15 @@ npm run check
 npm start
 ```
 
-### Build Windows portable `.exe`
+### Build Windows portable `.exe` or macOS `.dmg`
 ```bash
-npm run build:win
+npm run build:win     # dist/TortieDesktopPet.exe
+npm run build:mac     # dist/TortieDesktopPet-mac-x64.dmg & arm64.dmg
 ```
-Output: `dist/TortieDesktopPet.exe`
 
 ### Automated GitHub Releases
-Pushing a version tag (like `v1.0.0`) automatically builds `TortieDesktopPet.exe` on `windows-latest` via [`.github/workflows/release-windows.yml`](.github/workflows/release-windows.yml) and publishes it to a GitHub Release.
-You can also trigger a manual build anytime from the **Actions** tab → **Release Windows Desktop Pet** → **Run workflow**.
+Pushing a version tag (like `v1.0.1`) automatically builds Windows (`windows-latest`) and macOS (`macos-latest`) installers via [`.github/workflows/release.yml`](.github/workflows/release.yml) and publishes all three assets to a single GitHub Release.
+You can also trigger a manual build anytime from the **Actions** tab → **Release Desktop Pet (Windows & macOS)** → **Run workflow**.
 
 ### SVG Artwork
 All 16 lightweight vector cat frames live in [`assets/frames/`](assets/frames/) on a `258×150` canvas with baseline `y=142`, matching the pose structure of [`petdesktop`](https://github.com/Barun-Chhetri/petdesktop):

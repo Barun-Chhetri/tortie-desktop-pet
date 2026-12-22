@@ -46,12 +46,18 @@ function saveSettings() {
   }
 }
 
+function getOverlayLevel() {
+  // On macOS, 'status' (25) floats right above the Dock (20) without covering popups/Spotlight.
+  // On Windows, 'screen-saver' keeps the pet cleanly above the Taskbar and maximized windows.
+  return process.platform === 'darwin' ? 'status' : 'screen-saver';
+}
+
 function getWorkAreaBounds() {
   const display = screen.getPrimaryDisplay();
-  const wa = display.workArea; // Already DIP logical coords & excludes Windows Taskbar!
+  const wa = display.workArea; // Already DIP logical coords & excludes Taskbar / macOS Dock!
   const spriteH = Math.round(CANVAS_H * settings.scale);
   const winH = spriteH + BUBBLE_HEADROOM;
-  // Sink transparent bottom margin (150 - 142 = 8px) so paws touch the very top edge of the Taskbar
+  // Sink transparent bottom margin (150 - 142 = 8px) so paws touch the very top edge of the Taskbar/Dock
   const bottomPad = Math.round((CANVAS_H - BASELINE_Y) * settings.scale);
   const winY = Math.round(wa.y + wa.height - winH + bottomPad);
   return {
@@ -65,6 +71,7 @@ function getWorkAreaBounds() {
     canvasH: CANVAS_H,
     baselineY: BASELINE_Y,
     bottomPad,
+    platform: process.platform,
   };
 }
 
@@ -72,8 +79,11 @@ function repositionWindow() {
   if (!win || win.isDestroyed()) return;
   const b = getWorkAreaBounds();
   win.setBounds({ x: b.x, y: b.y, width: b.width, height: b.height }, false);
-  // Keep right above the taskbar and normal windows
-  win.setAlwaysOnTop(true, 'screen-saver');
+  // Keep right above the Taskbar / Dock
+  win.setAlwaysOnTop(true, getOverlayLevel());
+  if (process.platform === 'darwin') {
+    win.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true });
+  }
   win.webContents.send('display-metrics', b);
 }
 
@@ -112,9 +122,9 @@ function createWindow() {
     },
   });
 
-  // Start click-through so transparent areas never block desktop or taskbar clicks
+  // Start click-through so transparent areas never block desktop, Dock, or Taskbar clicks
   win.setIgnoreMouseEvents(true, { forward: true });
-  win.setAlwaysOnTop(true, 'screen-saver');
+  win.setAlwaysOnTop(true, getOverlayLevel());
   if (process.platform === 'darwin') {
     win.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true });
   }
@@ -213,7 +223,8 @@ function createTray() {
   if (icon.isEmpty()) {
     icon = nativeImage.createEmpty();
   } else {
-    icon = icon.resize({ width: 16, height: 16 });
+    const traySize = process.platform === 'darwin' ? 20 : 16;
+    icon = icon.resize({ width: traySize, height: traySize });
   }
   tray = new Tray(icon);
   tray.setToolTip('Tortie Desktop Pet');
@@ -259,18 +270,21 @@ if (!gotLock) {
   });
 
   app.whenReady().then(() => {
+    if (process.platform === 'darwin' && app.dock) {
+      app.dock.hide();
+    }
     loadSettings();
     petState.scale = settings.scale;
 
     createWindow();
     createTray();
 
-    // Keep pinned cleanly above taskbar when monitors/DPI/taskbar change
+    // Keep pinned cleanly above Dock/Taskbar when monitors/DPI/Dock change
     screen.on('display-metrics-changed', repositionWindow);
     screen.on('display-added', repositionWindow);
     screen.on('display-removed', repositionWindow);
 
-    // Periodic gentle re-check for taskbar auto-hide, DPI changes, and user returning from idle
+    // Periodic gentle re-check for Dock/Taskbar auto-hide, DPI changes, and user returning from idle
     setInterval(() => {
       if (win && !win.isDestroyed()) {
         const b = getWorkAreaBounds();
@@ -278,7 +292,7 @@ if (!gotLock) {
         if (cur.x !== b.x || cur.y !== b.y || cur.width !== b.width || cur.height !== b.height) {
           repositionWindow();
         }
-        win.setAlwaysOnTop(true, 'screen-saver');
+        win.setAlwaysOnTop(true, getOverlayLevel());
       }
       try {
         const idle = powerMonitor.getSystemIdleTime();
