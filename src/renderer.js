@@ -10,24 +10,24 @@ const FRAME_NAMES = [
   'groom', 'stretch', 'liedown', 'sleep', 'sleep_inhale',
 ];
 
-// Normalized visible hitboxes (0..1 of 258x150 canvas) for accurate click-through
+// Exact opaque hitboxes (0..1 of 258x150 canvas) computed from assets/frames/*.png
 const HITBOXES = {
-  idle:         { x1: 0.20, y1: 0.08, x2: 0.77, y2: 0.96 },
-  blink:        { x1: 0.20, y1: 0.08, x2: 0.77, y2: 0.96 },
-  happy:        { x1: 0.20, y1: 0.08, x2: 0.77, y2: 0.96 },
-  blep:         { x1: 0.20, y1: 0.08, x2: 0.77, y2: 0.96 },
-  sit:          { x1: 0.20, y1: 0.08, x2: 0.77, y2: 0.96 },
-  wave:         { x1: 0.20, y1: 0.08, x2: 0.77, y2: 0.96 },
-  walk_1:       { x1: 0.12, y1: 0.16, x2: 0.84, y2: 0.96 },
-  walk_2:       { x1: 0.10, y1: 0.18, x2: 0.84, y2: 0.96 },
-  walk_3:       { x1: 0.16, y1: 0.13, x2: 0.84, y2: 0.96 },
-  run_1:        { x1: 0.05, y1: 0.16, x2: 0.86, y2: 0.96 },
-  run_2:        { x1: 0.08, y1: 0.18, x2: 0.84, y2: 0.96 },
-  groom:        { x1: 0.20, y1: 0.09, x2: 0.78, y2: 0.96 },
-  stretch:      { x1: 0.14, y1: 0.09, x2: 0.90, y2: 0.96 },
-  liedown:      { x1: 0.22, y1: 0.36, x2: 0.80, y2: 0.96 },
-  sleep:        { x1: 0.20, y1: 0.42, x2: 0.80, y2: 0.96 },
-  sleep_inhale: { x1: 0.20, y1: 0.40, x2: 0.80, y2: 0.96 },
+  idle:         { x1: 0.306, y1: 0.100, x2: 0.674, y2: 0.947 },
+  blink:        { x1: 0.306, y1: 0.100, x2: 0.674, y2: 0.947 },
+  happy:        { x1: 0.306, y1: 0.100, x2: 0.674, y2: 0.947 },
+  blep:         { x1: 0.306, y1: 0.100, x2: 0.674, y2: 0.947 },
+  sit:          { x1: 0.298, y1: 0.100, x2: 0.682, y2: 0.947 },
+  wave:         { x1: 0.322, y1: 0.093, x2: 0.663, y2: 0.947 },
+  groom:        { x1: 0.275, y1: 0.140, x2: 0.709, y2: 0.947 },
+  liedown:      { x1: 0.244, y1: 0.453, x2: 0.740, y2: 0.947 },
+  walk_1:       { x1: 0.225, y1: 0.180, x2: 0.771, y2: 0.947 },
+  walk_2:       { x1: 0.229, y1: 0.180, x2: 0.764, y2: 0.947 },
+  walk_3:       { x1: 0.225, y1: 0.180, x2: 0.775, y2: 0.947 },
+  run_1:        { x1: 0.171, y1: 0.347, x2: 0.826, y2: 0.920 },
+  run_2:        { x1: 0.194, y1: 0.307, x2: 0.810, y2: 0.933 },
+  stretch:      { x1: 0.225, y1: 0.193, x2: 0.775, y2: 0.947 },
+  sleep:        { x1: 0.256, y1: 0.500, x2: 0.748, y2: 0.947 },
+  sleep_inhale: { x1: 0.240, y1: 0.473, x2: 0.760, y2: 0.947 },
 };
 
 // Frame sequences modeled on petdesktop's Clips enum
@@ -67,10 +67,10 @@ const catWrap = document.getElementById('cat-wrap');
 const catImg = document.getElementById('cat-img');
 const particlesEl = document.getElementById('particles');
 
-// Preload all SVG frames cleanly
+// Preload all RGBA PNG frames cleanly
 const frameSrc = {};
 for (const name of FRAME_NAMES) {
-  const url = `../assets/frames/${name}.svg`;
+  const url = `../assets/frames/${name}.png`;
   frameSrc[name] = url;
   const img = new Image();
   img.src = url;

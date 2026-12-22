@@ -72,8 +72,8 @@ npm run build:mac     # dist/TortieDesktopPet-mac-x64.dmg & arm64.dmg
 Pushing a version tag (like `v1.0.1`) automatically builds Windows (`windows-latest`) and macOS (`macos-latest`) installers via [`.github/workflows/release.yml`](.github/workflows/release.yml) and publishes all three assets to a single GitHub Release.
 You can also trigger a manual build anytime from the **Actions** tab → **Release Desktop Pet (Windows & macOS)** → **Run workflow**.
 
-### SVG Artwork
-All 16 lightweight vector cat frames live in [`assets/frames/`](assets/frames/) on a `258×150` canvas with baseline `y=142`, matching the pose structure of [`petdesktop`](https://github.com/Barun-Chhetri/petdesktop):
+### Sprite Artwork
+All 16 painterly pixel-art RGBA PNG frames live in [`assets/frames/`](assets/frames/) on a `258×150` canvas with baseline `y=142`, matching the art style, proportions, and pose structure of [`petdesktop`](https://github.com/Barun-Chhetri/petdesktop):
 - `idle`, `blink`, `happy`, `blep`, `sit`, `wave`
 - `walk_1`, `walk_2`, `walk_3`, `run_1`, `run_2`
 - `groom`, `stretch`, `liedown`, `sleep`, `sleep_inhale`

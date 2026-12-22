@@ -103,8 +103,8 @@ jobs:
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: ${{ github.event_name == 'workflow_dispatch' && 'v1.0.1' || github.ref_name }}
-          name: Tortie Desktop Pet ${{ github.event_name == 'workflow_dispatch' && 'v1.0.1' || github.ref_name }}
+          tag_name: ${{ github.event_name == 'workflow_dispatch' && 'v1.0.2' || github.ref_name }}
+          name: Tortie Desktop Pet ${{ github.event_name == 'workflow_dispatch' && 'v1.0.2' || github.ref_name }}
           generate_release_notes: true
           files: |
             release-assets/TortieDesktopPet.exe
