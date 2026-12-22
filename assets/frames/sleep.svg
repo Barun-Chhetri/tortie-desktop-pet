@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 258 150" width="258" height="150">
+  <defs>
+    <linearGradient id="slp1_fur" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#352C26"/>
+      <stop offset="50%" stop-color="#231D19"/>
+      <stop offset="100%" stop-color="#171310"/>
+    </linearGradient>
+    <linearGradient id="slp1_furFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#261F1B"/>
+      <stop offset="100%" stop-color="#15110E"/>
+    </linearGradient>
+    <linearGradient id="slp1_gin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7AD67"/>
+      <stop offset="55%" stop-color="#C9833C"/>
+      <stop offset="100%" stop-color="#9E5E27"/>
+    </linearGradient>
+    <linearGradient id="slp1_ginL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2CC93"/>
+      <stop offset="100%" stop-color="#D49A55"/>
+    </linearGradient>
+    <linearGradient id="slp1_cream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6E8CC"/>
+      <stop offset="100%" stop-color="#DEC092"/>
+    </linearGradient>
+    <linearGradient id="slp1_ear" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ECC7BF"/>
+      <stop offset="100%" stop-color="#CA9A90"/>
+    </linearGradient>
+    <radialGradient id="slp1_iris" cx="46%" cy="40%" r="56%">
+      <stop offset="0%" stop-color="#F8D258"/>
+      <stop offset="55%" stop-color="#D79622"/>
+      <stop offset="100%" stop-color="#8C530E"/>
+    </radialGradient>
+    <clipPath id="slp1_bc"><path d="M 52,123 C 48,88 80,68 128,68 C 174,68 206,88 204,122 C 202,138 184,142 156,142 L 90,142 C 66,142 54,136 52,123 Z"/></clipPath>
+    <clipPath id="slp1_tc"><path d="M 60,129 C 78,143 136,145 166,133 C 176,129 175,117 162,118 C 138,121 102,124 82,114 C 68,107 52,118 60,129 Z"/></clipPath>
+    <clipPath id="slp1_hc"><path d="M 134,104 C 134,88 148,79 167,80 C 185,81 196,92 195,106 C 194,120 180,128 162,127 C 145,126 134,117 134,104 Z"/></clipPath>
+  </defs>
+  <ellipse cx="130" cy="141.5" rx="82" ry="4.0" fill="#0D0907" opacity="0.22"/>
+  <g transform="translate(0,142) scale(1,1.000) translate(0,-142)">
+    <g>
+      <path d="M 52,123 C 48,88 80,68 128,68 C 174,68 206,88 204,122 C 202,138 184,142 156,142 L 90,142 C 66,142 54,136 52,123 Z" fill="url(#slp1_fur)"/>
+      <g clip-path="url(#slp1_bc)">
+        <path d="M 58,106 C 72,78 106,68 112,92 C 116,108 92,122 62,120 Z" fill="url(#slp1_gin)" opacity="0.88"/>
+        <path d="M 118,68 C 142,66 164,74 160,90 C 154,102 128,96 120,82 Z" fill="url(#slp1_gin)" opacity="0.72"/>
+        <path d="M 96,78 C 110,70 124,78 120,94 C 112,102 96,96 96,78 Z" fill="#9E5E27" opacity="0.72"/>
+        <ellipse cx="88" cy="96" rx="12" ry="5" fill="#211A16" opacity="0.52" transform="rotate(-16 88 96)"/>
+        <ellipse cx="136" cy="84" rx="10" ry="4.5" fill="#1F1915" opacity="0.46" transform="rotate(14 136 84)"/>
+        <ellipse cx="78" cy="112" rx="11" ry="4" fill="url(#slp1_ginL)" opacity="0.48" transform="rotate(12 78 112)"/>
+      </g>
+      <path d="M 52,123 C 48,88 80,68 128,68 C 174,68 206,88 204,122 C 202,138 184,142 156,142 L 90,142 C 66,142 54,136 52,123 Z" fill="none" stroke="#130F0C" stroke-width="2"/>
+    </g>
+
+    <g transform="rotate(6 165 104)">
+      <path d="M 183,88 L 190,68 C 191,64 196,65 196,70 L 194,94 Z" fill="#1B1613" stroke="#130F0C" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M 185.5,87 L 190.5,72 L 192,89 Z" fill="url(#slp1_ear)"/>
+      <path d="M 138,94 L 136,68 C 136,64 141,63 144,67 L 156,84 Z" fill="#221C18" stroke="#130F0C" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M 137,90 L 137,72 L 143,78 L 144,90 Z" fill="url(#slp1_gin)" opacity="0.95"/>
+      <path d="M 142,88 L 141,72 L 152,85 Z" fill="url(#slp1_ear)"/>
+
+      <path d="M 134,104 C 134,88 148,79 167,80 C 185,81 196,92 195,106 C 194,120 180,128 162,127 C 145,126 134,117 134,104 Z" fill="url(#slp1_fur)"/>
+      <g clip-path="url(#slp1_hc)">
+        <path d="M 132,92 C 146,84 162,92 158,108 C 154,118 142,122 132,115 Z" fill="url(#slp1_gin)" opacity="0.94"/>
+        <path d="M 164,80 C 168,86 168,93 166,97 C 162,95 160,88 161,81 Z" fill="url(#slp1_ginL)" opacity="0.92"/>
+        <ellipse cx="168" cy="110" rx="4.2" ry="3.2" fill="url(#slp1_cream)" opacity="0.88"/>
+        <ellipse cx="166" cy="122" rx="10" ry="5" fill="url(#slp1_cream)" opacity="0.92"/>
+      </g>
+      <path d="M 134,104 C 134,88 148,79 167,80 C 185,81 196,92 195,106 C 194,120 180,128 162,127 C 145,126 134,117 134,104 Z" fill="none" stroke="#130F0C" stroke-width="2"/>
+    <path d="M 148.6,106.4 Q 155.0,110.8 161.4,106.4" fill="none" stroke="#120E0C" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 149.8,105.8 Q 155.0,109.2 160.2,105.8" fill="none" stroke="#EBCAA0" stroke-width="1.0" stroke-linecap="round" opacity="0.65"/>
+    <ellipse cx="180" cy="107.8" rx="5.7" ry="3.8" fill="#B98D64" opacity="0.48"/>
+    <path d="M 173.8,107.4 Q 180.0,111.8 186.2,107.4" fill="none" stroke="#120E0C" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 175.0,106.8 Q 180.0,110.2 185.0,106.8" fill="none" stroke="#EBCAA0" stroke-width="1.0" stroke-linecap="round" opacity="0.65"/>
+      <path d="M 164.5,113.5 Q 168,116.5 171.5,113.5 L 168,111 Z" fill="#231B18"/>
+      <path d="M 162,117 Q 165.5,119.5 168,117 Q 170.5,119.5 174,117" fill="none" stroke="#14100D" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
+
+    <g>
+      <path d="M 60,129 C 78,143 136,145 166,133 C 176,129 175,117 162,118 C 138,121 102,124 82,114 C 68,107 52,118 60,129 Z" fill="url(#slp1_fur)"/>
+      <g clip-path="url(#slp1_tc)">
+        <ellipse cx="110" cy="131" rx="22" ry="8" fill="url(#slp1_gin)" opacity="0.88"/>
+        <ellipse cx="80" cy="122" rx="14" ry="8" fill="#9E5E27" opacity="0.82"/>
+        <ellipse cx="160" cy="126" rx="14" ry="8" fill="url(#slp1_cream)" opacity="0.92"/>
+        <ellipse cx="144" cy="132" rx="10" ry="6" fill="#E7AD67" opacity="0.72"/>
+      </g>
+      <path d="M 60,129 C 78,143 136,145 166,133 C 176,129 175,117 162,118 C 138,121 102,124 82,114 C 68,107 52,118 60,129 Z" fill="none" stroke="#130F0C" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

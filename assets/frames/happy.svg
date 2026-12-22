@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 258 150" width="258" height="150">
+  <defs>
+    <linearGradient id="st_happy_fur" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#352C26"/>
+      <stop offset="50%" stop-color="#231D19"/>
+      <stop offset="100%" stop-color="#171310"/>
+    </linearGradient>
+    <linearGradient id="st_happy_furFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#261F1B"/>
+      <stop offset="100%" stop-color="#15110E"/>
+    </linearGradient>
+    <linearGradient id="st_happy_gin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7AD67"/>
+      <stop offset="55%" stop-color="#C9833C"/>
+      <stop offset="100%" stop-color="#9E5E27"/>
+    </linearGradient>
+    <linearGradient id="st_happy_ginL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2CC93"/>
+      <stop offset="100%" stop-color="#D49A55"/>
+    </linearGradient>
+    <linearGradient id="st_happy_cream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6E8CC"/>
+      <stop offset="100%" stop-color="#DEC092"/>
+    </linearGradient>
+    <linearGradient id="st_happy_ear" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ECC7BF"/>
+      <stop offset="100%" stop-color="#CA9A90"/>
+    </linearGradient>
+    <radialGradient id="st_happy_iris" cx="46%" cy="40%" r="56%">
+      <stop offset="0%" stop-color="#F8D258"/>
+      <stop offset="55%" stop-color="#D79622"/>
+      <stop offset="100%" stop-color="#8C530E"/>
+    </radialGradient>
+    <clipPath id="st_happy_tc"><path d="M 114,135 C 90,141 62,140 53,124 C 46,110 58,97 73,103 C 84,107 83,119 98,121 C 107,122 114,120 120,117 Z"/></clipPath>
+    <clipPath id="st_happy_bc"><path d="M 122,72 C 109,83 97,104 99,128 C 100,138 111,142 128,142 L 166,142 C 183,142 194,137 195,125 C 196,104 184,82 170,72 Z"/></clipPath>
+    <clipPath id="st_happy_hc"><path d="M 113,56 C 110,39 123,27 146,27 C 169,27 182,39 180,57 C 179,72 166,83 146,83 C 126,83 114,72 113,56 Z"/></clipPath>
+  </defs>
+  <ellipse cx="136" cy="141.5" rx="67" ry="4.0" fill="#0D0907" opacity="0.22"/>
+  <!-- Curled tortie tail with cream tip -->
+  <g>
+    <path d="M 114,135 C 90,141 62,140 53,124 C 46,110 58,97 73,103 C 84,107 83,119 98,121 C 107,122 114,120 120,117 Z" fill="url(#st_happy_fur)"/>
+    <g clip-path="url(#st_happy_tc)">
+      <ellipse cx="86" cy="131" rx="20" ry="8" fill="url(#st_happy_gin)" opacity="0.9"/>
+      <ellipse cx="67" cy="122" rx="12" ry="9" fill="#9E5E27" opacity="0.76"/>
+      <ellipse cx="60" cy="109" rx="11" ry="8" fill="url(#st_happy_cream)" opacity="0.9"/>
+      <ellipse cx="73" cy="107" rx="7" ry="5" fill="#E7AD67" opacity="0.72"/>
+      <ellipse cx="105" cy="128" rx="9" ry="5" fill="#C9833C" opacity="0.65"/>
+    </g>
+    <path d="M 114,135 C 90,141 62,140 53,124 C 46,110 58,97 73,103 C 84,107 83,119 98,121 C 107,122 114,120 120,117 Z" fill="none" stroke="#130F0C" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Smooth rounded seated body -->
+  <g>
+    <path d="M 122,72 C 109,83 97,104 99,128 C 100,138 111,142 128,142 L 166,142 C 183,142 194,137 195,125 C 196,104 184,82 170,72 Z" fill="url(#st_happy_fur)"/>
+    <g clip-path="url(#st_happy_bc)">
+      <!-- Swirling caramel tortie brindling across haunches & shoulders -->
+      <path d="M 96,101 C 110,91 128,99 124,119 C 120,132 106,136 96,129 Z" fill="url(#st_happy_gin)" opacity="0.88"/>
+      <path d="M 103,108 C 111,103 118,108 115,117 C 110,122 102,118 103,108 Z" fill="url(#st_happy_ginL)" opacity="0.45"/>
+      <path d="M 167,89 C 181,86 196,97 196,115 C 195,126 182,127 173,116 Z" fill="url(#st_happy_gin)" opacity="0.88"/>
+      <path d="M 173,121 C 184,117 197,123 196,135 L 176,143 Z" fill="#9E5E27" opacity="0.76"/>
+      <!-- Soft cozy cream/peach chest bib (no harsh edges) -->
+      <path d="M 129,76 C 130,96 136,110 147,113 C 158,110 164,96 165,76 Z" fill="url(#st_happy_cream)" opacity="0.93"/>
+      <path d="M 131,82 C 138,94 147,96 156,88 C 161,95 160,104 152,109 C 144,111 136,106 132,96 Z" fill="url(#st_happy_ginL)" opacity="0.46"/>
+      <!-- Delicate dark fur speckles inside orange patches -->
+      <ellipse cx="111" cy="121" rx="5" ry="2.6" fill="#231D19" opacity="0.52" transform="rotate(-18 111 121)"/>
+      <ellipse cx="184" cy="107" rx="5.5" ry="3" fill="#201A16" opacity="0.48" transform="rotate(20 184 107)"/>
+    </g>
+    <path d="M 122,72 C 109,83 97,104 99,128 C 100,138 111,142 128,142 L 166,142 C 183,142 194,137 195,125 C 196,104 184,82 170,72 Z" fill="none" stroke="#130F0C" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Subtle chest fur tuft -->
+    <path d="M 139,105 L 143.5,111.5 L 147,108.5 L 150.5,111.5 L 155,105" fill="none" stroke="#BA9263" stroke-width="1.05" opacity="0.5" stroke-linecap="round"/>
+  </g>
+  <!-- Soft leg separation shadows & tortoiseshell-flecked paws -->
+  <path d="M 124,104 C 122,118 122,130 123,138 C 124,142 142,142 143,138 C 144,129 144,118 143,108" fill="none" stroke="#130F0C" stroke-width="1.6" stroke-linecap="round" opacity="0.78"/>
+  <path d="M 126,114 C 133,111 139,116 141,124 L 135,129 C 129,127 125,122 125,117 Z" fill="url(#st_happy_gin)" opacity="0.82"/>
+  <path d="M 151,108 C 150,118 150,129 151,138 C 152,142 170,142 171,138 C 172,130 172,118 169,104" fill="none" stroke="#130F0C" stroke-width="1.6" stroke-linecap="round" opacity="0.78"/>
+  <path d="M 154,119 C 160,116 166,119 168,125 L 164,130 C 158,130 153,127 153,123 Z" fill="url(#st_happy_gin)" opacity="0.78"/>
+  <ellipse cx="133.2" cy="138.8" rx="9.8" ry="4.4" fill="#231D19" stroke="#130F0C" stroke-width="1.6"/>
+  <path d="M 129.5,137 L 129.5,142 M 135,137 L 135,142" stroke="#120E0B" stroke-width="1.3" stroke-linecap="round"/>
+  <ellipse cx="161.2" cy="138.8" rx="9.8" ry="4.4" fill="#231D19" stroke="#130F0C" stroke-width="1.6"/>
+  <path d="M 157.5,137 L 157.5,142 M 163,137 L 163,142" stroke="#120E0B" stroke-width="1.3" stroke-linecap="round"/>
+
+  <!-- Head -->
+  <g transform="translate(0,1.5) rotate(0 146 60)">
+    <!-- Right ear (viewer left) with ginger outer patch per IMG_0136 -->
+    <g >
+      <path d="M 116,44 L 115,16 C 115,11.5 121,10.5 125,14.5 L 139,30 Z" fill="#221C18" stroke="#130F0C" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M 116,40 L 116,21 L 122,27 L 123,37 Z" fill="url(#st_happy_gin)" opacity="0.92"/>
+      <path d="M 120,38 L 120,20 L 134,32 Z" fill="url(#st_happy_ear)"/>
+      <circle cx="123.5" cy="28.5" r="0.9" fill="#8C6860" opacity="0.5"/>
+      <circle cx="126.5" cy="31.5" r="0.8" fill="#8C6860" opacity="0.45"/>
+      <path d="M 121,34 Q 125,32 127,35.5" fill="none" stroke="#F4E5CA" stroke-width="1.3" stroke-linecap="round" opacity="0.88"/>
+    </g>
+    <!-- Left ear (viewer right) -->
+    <g>
+      <path d="M 176,44 L 177,16 C 177,11.5 171,10.5 167,14.5 L 153,30 Z" fill="#221C18" stroke="#130F0C" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M 172,38 L 172,20 L 158,32 Z" fill="url(#st_happy_ear)"/>
+      <circle cx="169" cy="28.5" r="0.9" fill="#8C6860" opacity="0.5"/>
+      <path d="M 171,34 Q 167,32 165,35.5" fill="none" stroke="#F4E5CA" stroke-width="1.3" stroke-linecap="round" opacity="0.88"/>
+    </g>
+
+    <path d="M 113,56 C 110,39 123,27 146,27 C 169,27 182,39 180,57 C 179,72 166,83 146,83 C 126,83 114,72 113,56 Z" fill="url(#st_happy_fur)"/>
+    <g clip-path="url(#st_happy_hc)">
+      <!-- Signature right-side (viewer left) golden-ginger patch from IMG_0139 -->
+      <path d="M 110,41 C 125,34 139,42 137,60 C 136,72 124,78 111,72 Z" fill="url(#st_happy_gin)" opacity="0.94"/>
+      <ellipse cx="122" cy="53" rx="10" ry="7" fill="url(#st_happy_ginL)" opacity="0.52"/>
+      <!-- Forehead peach-amber blaze between eyes -->
+      <path d="M 142,27 C 146,34 147,42 146,48 C 142,46 139,38 140,28 Z" fill="url(#st_happy_ginL)" opacity="0.92"/>
+      <!-- Soft cream eyebrow flecks -->
+      <ellipse cx="131" cy="42" rx="6.2" ry="2.6" fill="#F1DFBC" opacity="0.72" transform="rotate(-14 131 42)"/>
+      <ellipse cx="162" cy="43" rx="5.5" ry="2.4" fill="#E3A55D" opacity="0.74" transform="rotate(14 162 43)"/>
+      <!-- Smaller caramel fleck on viewer-right cheek -->
+      <path d="M 164,61 C 174,56 182,62 180,74 C 173,78 164,74 163,66 Z" fill="url(#st_happy_gin)" opacity="0.76"/>
+      <!-- Dark brindle flecks across warm patch -->
+      <ellipse cx="121" cy="63" rx="5.0" ry="2.3" fill="#231D19" opacity="0.45" transform="rotate(14 121 63)"/>
+      <ellipse cx="128" cy="48" rx="3.2" ry="1.8" fill="#241C17" opacity="0.4"/>
+      <!-- Cute warm cream nose bridge & chin patch -->
+      <ellipse cx="146" cy="58.5" rx="4.2" ry="3.2" fill="url(#st_happy_cream)" opacity="0.86"/>
+      <ellipse cx="146" cy="76.0" rx="11.0" ry="5.5" fill="url(#st_happy_cream)" opacity="0.94"/>
+      <ellipse cx="150" cy="75.0" rx="5.2" ry="3.2" fill="#E7AD67" opacity="0.42"/>
+      <!-- Soft cheek blush -->
+      <ellipse cx="124" cy="64.5" rx="4.6" ry="2.3" fill="#E69B8C" opacity="0.24"/>
+      <ellipse cx="168" cy="64.5" rx="4.6" ry="2.3" fill="#E69B8C" opacity="0.24"/>
+    </g>
+    <path d="M 113,56 C 110,39 123,27 146,27 C 169,27 182,39 180,57 C 179,72 166,83 146,83 C 126,83 114,72 113,56 Z" fill="none" stroke="#130F0C" stroke-width="2"/>
+    <path d="M 124.5,57.0 Q 132.0,50.0 139.5,57.0" fill="none" stroke="#120E0C" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 125.7,55.8 Q 132.0,49.0 138.3,55.8" fill="none" stroke="#EBCAA0" stroke-width="0.9" stroke-linecap="round" opacity="0.6"/>
+    <ellipse cx="160" cy="55.2" rx="6.9" ry="3.8" fill="#B98D64" opacity="0.45"/>
+    <path d="M 152.5,57.0 Q 160.0,50.0 167.5,57.0" fill="none" stroke="#120E0C" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 153.7,55.8 Q 160.0,49.0 166.3,55.8" fill="none" stroke="#EBCAA0" stroke-width="0.9" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 142,63.5 Q 146,66.8 150,63.5 L 146,60.6 Z" fill="#231B18"/>
+    <ellipse cx="145.1" cy="62.2" rx="1.6" ry="0.9" fill="#5E4C43" opacity="0.7"/>
+    <path d="M 146,65.2 L 146,67.8" stroke="#14100D" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 138.2,67.6 Q 142.3,71.4 146,67.8 Q 149.7,71.4 153.8,67.6" fill="none" stroke="#14100D" stroke-width="1.5" stroke-linecap="round"/>
+    <g stroke="#F0E4D0" stroke-width="1.0" stroke-linecap="round" opacity="0.8">
+      <path d="M 133,62.5 Q 119.0,59.0 108.0,56.0"/>
+      <path d="M 132,65.5 Q 118.0,65.0 106.0,66.0"/>
+      <path d="M 134,68.5 Q 122.0,70.5 112.0,73.5"/>
+      <path d="M 159,62.5 Q 173.0,59.0 184.0,56.0"/>
+      <path d="M 160,65.5 Q 174.0,65.0 186.0,66.0"/>
+      <path d="M 158,68.5 Q 170.0,70.5 180.0,73.5"/>
+    </g>
+  </g>
+</svg>

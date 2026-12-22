@@ -1,0 +1,68 @@
+{
+  "canvas": [
+    258,
+    150
+  ],
+  "baselineY": 142,
+  "frames": [
+    "idle",
+    "blink",
+    "happy",
+    "blep",
+    "sit",
+    "wave",
+    "walk_1",
+    "walk_2",
+    "walk_3",
+    "run_1",
+    "run_2",
+    "groom",
+    "stretch",
+    "liedown",
+    "sleep",
+    "sleep_inhale"
+  ],
+  "animations": {
+    "idle": [
+      "idle"
+    ],
+    "blink": [
+      "blink"
+    ],
+    "happy": [
+      "happy"
+    ],
+    "blep": [
+      "blep"
+    ],
+    "sit": [
+      "sit"
+    ],
+    "wave": [
+      "wave"
+    ],
+    "walk": [
+      "walk_1",
+      "walk_2",
+      "walk_3",
+      "walk_2"
+    ],
+    "run": [
+      "run_1",
+      "run_2"
+    ],
+    "groom": [
+      "groom"
+    ],
+    "stretch": [
+      "stretch"
+    ],
+    "liedown": [
+      "liedown"
+    ],
+    "sleep": [
+      "sleep",
+      "sleep_inhale"
+    ]
+  }
+}

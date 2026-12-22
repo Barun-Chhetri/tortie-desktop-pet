@@ -1,0 +1,47 @@
+{
+  "name": "tortie-desktop-pet",
+  "productName": "Tortie Desktop Pet",
+  "version": "1.0.0",
+  "description": "A cozy tortoiseshell cat desktop pet that lives right above your Windows Taskbar.",
+  "main": "src/main.js",
+  "author": "Barun Chhetri",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "check": "node --check src/main.js && node --check src/preload.js && node --check src/renderer.js",
+    "build:win": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.barunchhetri.tortie-desktop-pet",
+    "productName": "Tortie Desktop Pet",
+    "copyright": "Copyright © 2026 Barun Chhetri",
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "assets"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico",
+      "forceCodeSigning": false
+    },
+    "portable": {
+      "artifactName": "TortieDesktopPet.exe"
+    }
+  }
+}

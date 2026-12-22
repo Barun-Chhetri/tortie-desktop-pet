@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 258 150" width="258" height="150">
+  <defs>
+    <linearGradient id="wr_run_2_fur" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#352C26"/>
+      <stop offset="50%" stop-color="#231D19"/>
+      <stop offset="100%" stop-color="#171310"/>
+    </linearGradient>
+    <linearGradient id="wr_run_2_furFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#261F1B"/>
+      <stop offset="100%" stop-color="#15110E"/>
+    </linearGradient>
+    <linearGradient id="wr_run_2_gin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7AD67"/>
+      <stop offset="55%" stop-color="#C9833C"/>
+      <stop offset="100%" stop-color="#9E5E27"/>
+    </linearGradient>
+    <linearGradient id="wr_run_2_ginL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2CC93"/>
+      <stop offset="100%" stop-color="#D49A55"/>
+    </linearGradient>
+    <linearGradient id="wr_run_2_cream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6E8CC"/>
+      <stop offset="100%" stop-color="#DEC092"/>
+    </linearGradient>
+    <linearGradient id="wr_run_2_ear" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ECC7BF"/>
+      <stop offset="100%" stop-color="#CA9A90"/>
+    </linearGradient>
+    <radialGradient id="wr_run_2_iris" cx="46%" cy="40%" r="56%">
+      <stop offset="0%" stop-color="#F8D258"/>
+      <stop offset="55%" stop-color="#D79622"/>
+      <stop offset="100%" stop-color="#8C530E"/>
+    </radialGradient>
+    <clipPath id="wr_run_2_tc"><path d="M 78,86 C 52,79 30,66 20,51 C 14,41 28,36 36,46 C 45,58 60,70 84,78 Z"/></clipPath>
+    <clipPath id="wr_run_2_bc"><path d="M 74,84 C 85,69 124,69 156,72 C 172,73 182,78 184,88 C 185,102 170,117 148,118 C 118,120 88,118 75,106 C 68,99 68,91 74,84 Z"/></clipPath>
+    <clipPath id="wr_run_2_hc"><path d="M 158,64 C 159,46 172,38 190,41 C 204,44 212,56 210,70 C 208,82 195,90 179,88 C 164,86 157,77 158,64 Z"/></clipPath>
+  </defs>
+  <ellipse cx="126" cy="141.5" rx="68" ry="4.0" fill="#0D0907" opacity="0.22"/>
+  <g transform="translate(0,1.5) rotate(2.0 125 96)">
+    <!-- Plush tortie tail -->
+    <g>
+      <path d="M 78,86 C 52,79 30,66 20,51 C 14,41 28,36 36,46 C 45,58 60,70 84,78 Z" fill="url(#wr_run_2_fur)"/>
+      <g clip-path="url(#wr_run_2_tc)">
+        <ellipse cx="48" cy="60" rx="16" ry="9" fill="url(#wr_run_2_gin)" opacity="0.88"/>
+        <ellipse cx="27" cy="45" rx="12" ry="9" fill="url(#wr_run_2_cream)" opacity="0.92"/>
+        <ellipse cx="66" cy="76" rx="10" ry="6" fill="#9E5E27" opacity="0.78"/>
+      </g>
+      <path d="M 78,86 C 52,79 30,66 20,51 C 14,41 28,36 36,46 C 45,58 60,70 84,78 Z" fill="none" stroke="#130F0C" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Far legs -->
+    <path d="M 83.8,105.0 Q 99.5,120.5 107.0,133.0 C 106.0,138.6 121.5,138.6 120.5,133.8 Q 112.8,120.5 100.8,105.0 Z" fill="url(#wr_run_2_furFar)" stroke="#120E0B" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M 145.3,105.0 Q 133.8,121.0 131.2,134.0 C 130.3,139.6 145.0,139.6 144.1,134.8 Q 146.5,121.0 159.3,105.0 Z" fill="url(#wr_run_2_furFar)" stroke="#120E0B" stroke-width="1.8" stroke-linejoin="round"/>
+
+    <!-- Near legs (drawn behind body edge, with soft rounded seam at haunch) -->
+    <path d="M 85.4,103.0 Q 106.2,121.0 116.8,136.0 C 115.7,141.6 132.0,141.6 130.9,136.8 Q 120.1,121.0 103.4,103.0 Z" fill="url(#wr_run_2_fur)" stroke="#130F0C" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M 148.8,103.0 Q 128.5,121.0 121.0,136.0 C 120.0,141.6 135.5,141.6 134.5,136.8 Q 141.8,121.0 163.8,103.0 Z" fill="url(#wr_run_2_fur)" stroke="#130F0C" stroke-width="1.9" stroke-linejoin="round"/>
+
+    <!-- Sleek domestic shorthair tortie body -->
+    <g>
+      <path d="M 74,84 C 85,69 124,69 156,72 C 172,73 182,78 184,88 C 185,102 170,117 148,118 C 118,120 88,118 75,106 C 68,99 68,91 74,84 Z" fill="url(#wr_run_2_fur)"/>
+      <g clip-path="url(#wr_run_2_bc)">
+        <path d="M 76,80 C 90,69 109,70 107,87 C 105,99 87,104 72,95 Z" fill="url(#wr_run_2_gin)" opacity="0.9"/>
+        <path d="M 118,72 C 134,70 148,78 144,94 C 138,106 121,105 115,91 Z" fill="url(#wr_run_2_gin)" opacity="0.88"/>
+        <path d="M 124,75 C 132,73 139,78 136,86 C 130,92 121,88 124,75 Z" fill="url(#wr_run_2_ginL)" opacity="0.5"/>
+        <path d="M 96,104 C 112,96 128,103 126,118 L 94,120 Z" fill="#9E5E27" opacity="0.82"/>
+        <path d="M 150,96 C 166,90 180,98 176,114 C 168,121 153,119 148,111 Z" fill="url(#wr_run_2_cream)" opacity="0.72"/>
+        <ellipse cx="95" cy="84" rx="6" ry="3" fill="#201A16" opacity="0.5" transform="rotate(-14 95 84)"/>
+        <ellipse cx="132" cy="89" rx="7" ry="3.2" fill="#211B17" opacity="0.48" transform="rotate(18 132 89)"/>
+      </g>
+      <path d="M 74,84 C 85,69 124,69 156,72 C 172,73 182,78 184,88 C 185,102 170,117 148,118 C 118,120 88,118 75,106 C 68,99 68,91 74,84 Z" fill="none" stroke="#130F0C" stroke-width="2" stroke-linejoin="round"/>
+      <!-- Soft patch blending near hip & shoulder -->
+      <path d="M 88,105 C 94,112 104,114 109,108" fill="none" stroke="#C9833C" stroke-width="2.2" opacity="0.45" stroke-linecap="round"/>
+    </g>
+
+    <!-- Side-profile head smoothly seated onto neck -->
+    <g transform="translate(0,1) rotate(-5 180 68)">
+      <!-- Far ear -->
+      <path d="M 183,46 L 194,21 C 196,17 201,18 201,23 L 200,50 Z" fill="#1B1613" stroke="#130F0C" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M 187,45 L 195,27 L 197,46 Z" fill="url(#wr_run_2_ear)" opacity="0.9"/>
+      <!-- Near ear (warm ginger patch behind ear per IMG_0136) -->
+      <path d="M 164,51 L 166,21 C 166,17 171,16 174,20 L 185,43 Z" fill="#221C18" stroke="#130F0C" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M 165,47 L 167,26 L 173,33 L 172,46 Z" fill="url(#wr_run_2_gin)" opacity="0.92"/>
+      <path d="M 169,46 L 170,27 L 180,42 Z" fill="url(#wr_run_2_ear)"/>
+      <path d="M 170,41 Q 174,39 175,43" fill="none" stroke="#F4E5CA" stroke-width="1.2" stroke-linecap="round" opacity="0.85"/>
+
+      <path d="M 158,64 C 159,46 172,38 190,41 C 204,44 212,56 210,70 C 208,82 195,90 179,88 C 164,86 157,77 158,64 Z" fill="url(#wr_run_2_fur)"/>
+      <g clip-path="url(#wr_run_2_hc)">
+        <path d="M 156,51 C 169,45 185,49 183,68 C 182,81 168,86 157,79 Z" fill="url(#wr_run_2_gin)" opacity="0.92"/>
+        <ellipse cx="171" cy="63" rx="9" ry="6" fill="url(#wr_run_2_ginL)" opacity="0.5"/>
+        <ellipse cx="187" cy="49" rx="6" ry="2.8" fill="#F1DFBC" opacity="0.72" transform="rotate(12 187 49)"/>
+        <ellipse cx="204" cy="66" rx="5.5" ry="4" fill="url(#wr_run_2_cream)" opacity="0.84"/>
+        <ellipse cx="199" cy="82" rx="9.5" ry="4.8" fill="url(#wr_run_2_cream)" opacity="0.92"/>
+        <ellipse cx="169" cy="74" rx="4.5" ry="2.2" fill="#231D19" opacity="0.45"/>
+      </g>
+      <path d="M 158,64 C 159,46 172,38 190,41 C 204,44 212,56 210,70 C 208,82 195,90 179,88 C 164,86 157,77 158,64 Z" fill="none" stroke="#130F0C" stroke-width="2"/>
+    <ellipse cx="192.5" cy="62.0" rx="7.8" ry="7.9" fill="#14100D"/>
+    <ellipse cx="192.5" cy="62.0" rx="6.6" ry="6.8" fill="url(#wr_run_2_iris)"/>
+    <ellipse cx="193.9" cy="62.3" rx="2.8" ry="5.2" fill="#14100D"/>
+    <circle cx="190.7" cy="59.6" r="2.2" fill="#FFFFFF" opacity="0.96"/>
+    <circle cx="195.2" cy="64.1" r="1.0" fill="#FFFFFF" opacity="0.72"/>
+    <path d="M 185.0,60.9 Q 192.5,53.6 200.0,61.3" fill="none" stroke="#110D0B" stroke-width="2.0" stroke-linecap="round"/>
+      <path d="M 206.5,69.5 L 211.0,71.8 L 207.0,74.0 Z" fill="#221A17"/>
+      <path d="M 206.5,73.5 Q 202.0,78.5 196.5,75.5" fill="none" stroke="#14100D" stroke-width="1.5" stroke-linecap="round"/>
+    <g stroke="#F0E4D0" stroke-width="1.0" stroke-linecap="round" opacity="0.82">
+      <path d="M 201,72 Q 215,69 228,67"/>
+      <path d="M 201,75 Q 216,76 229,77"/>
+      <path d="M 199,78 Q 212,81 223,85"/>
+    </g>
+    </g>
+  </g>
+</svg>

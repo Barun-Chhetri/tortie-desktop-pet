@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 258 150" width="258" height="150">
+  <defs>
+    <linearGradient id="grm_fur" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#352C26"/>
+      <stop offset="50%" stop-color="#231D19"/>
+      <stop offset="100%" stop-color="#171310"/>
+    </linearGradient>
+    <linearGradient id="grm_furFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#261F1B"/>
+      <stop offset="100%" stop-color="#15110E"/>
+    </linearGradient>
+    <linearGradient id="grm_gin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7AD67"/>
+      <stop offset="55%" stop-color="#C9833C"/>
+      <stop offset="100%" stop-color="#9E5E27"/>
+    </linearGradient>
+    <linearGradient id="grm_ginL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2CC93"/>
+      <stop offset="100%" stop-color="#D49A55"/>
+    </linearGradient>
+    <linearGradient id="grm_cream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6E8CC"/>
+      <stop offset="100%" stop-color="#DEC092"/>
+    </linearGradient>
+    <linearGradient id="grm_ear" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ECC7BF"/>
+      <stop offset="100%" stop-color="#CA9A90"/>
+    </linearGradient>
+    <radialGradient id="grm_iris" cx="46%" cy="40%" r="56%">
+      <stop offset="0%" stop-color="#F8D258"/>
+      <stop offset="55%" stop-color="#D79622"/>
+      <stop offset="100%" stop-color="#8C530E"/>
+    </radialGradient>
+    <clipPath id="grm_tc"><path d="M 118,135 C 94,141 66,139 56,124 C 49,111 61,99 75,103 C 87,107 87,119 102,121 C 110,122 116,121 120,119 Z"/></clipPath>
+    <clipPath id="grm_bc"><path d="M 114,76 C 98,92 94,119 102,135 C 106,141 120,142 138,142 L 166,142 C 181,142 189,136 190,123 C 191,100 177,78 158,69 C 140,61 124,66 114,76 Z"/></clipPath>
+    <clipPath id="grm_hc"><path d="M 134,53 C 134,36 148,28 169,31 C 188,34 198,48 194,64 C 190,79 175,87 156,83 C 139,79 133,67 134,53 Z"/></clipPath>
+  </defs>
+  <ellipse cx="134" cy="141.5" rx="67" ry="4.0" fill="#0D0907" opacity="0.22"/>
+  <g>
+    <path d="M 118,135 C 94,141 66,139 56,124 C 49,111 61,99 75,103 C 87,107 87,119 102,121 C 110,122 116,121 120,119 Z" fill="url(#grm_fur)"/>
+    <g clip-path="url(#grm_tc)">
+      <ellipse cx="86" cy="131" rx="19" ry="8" fill="url(#grm_gin)" opacity="0.88"/>
+      <ellipse cx="62" cy="111" rx="10" ry="7" fill="url(#grm_cream)" opacity="0.92"/>
+    </g>
+    <path d="M 118,135 C 94,141 66,139 56,124 C 49,111 61,99 75,103 C 87,107 87,119 102,121 C 110,122 116,121 120,119 Z" fill="none" stroke="#130F0C" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <g>
+    <path d="M 114,76 C 98,92 94,119 102,135 C 106,141 120,142 138,142 L 166,142 C 181,142 189,136 190,123 C 191,100 177,78 158,69 C 140,61 124,66 114,76 Z" fill="url(#grm_fur)"/>
+    <g clip-path="url(#grm_bc)">
+      <path d="M 96,104 C 112,95 129,103 125,122 C 119,133 104,136 96,128 Z" fill="url(#grm_gin)" opacity="0.88"/>
+      <path d="M 122,68 C 140,64 154,76 150,94 C 144,102 126,98 120,84 Z" fill="url(#grm_gin)" opacity="0.8"/>
+      <path d="M 152,92 C 166,90 184,102 182,122 L 154,128 Z" fill="url(#grm_cream)" opacity="0.68"/>
+    </g>
+    <path d="M 114,76 C 98,92 94,119 102,135 C 106,141 120,142 138,142 L 166,142 C 181,142 189,136 190,123 C 191,100 177,78 158,69 C 140,61 124,66 114,76 Z" fill="none" stroke="#130F0C" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <!-- Planted paw -->
+  <path d="M 142,110 L 143,138 C 143,142 161,142 162,138 L 160,110" fill="none" stroke="#130F0C" stroke-width="1.6" stroke-linecap="round"/>
+  <ellipse cx="152.5" cy="138.8" rx="9.8" ry="4.4" fill="#231D19" stroke="#130F0C" stroke-width="1.6"/>
+  <!-- Raised paw being licked -->
+  <path d="M 156,112 C 166,103 177,97 183,95 C 190,92 192,81 183,80 C 175,79 166,91 154,100 Z" fill="url(#grm_fur)" stroke="#130F0C" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="171" cy="95" rx="7" ry="4.2" fill="url(#grm_gin)" opacity="0.82" transform="rotate(-24 171 95)"/>
+  <!-- Tilted head licking paw with cute pink tongue -->
+  <g transform="rotate(14 166 57)">
+    <path d="M 141,44 L 140,17 C 140,12.5 146,12 150,16 L 162,33 Z" fill="#221C18" stroke="#130F0C" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M 145,40 L 145,21 L 157,33 Z" fill="url(#grm_ear)"/>
+    <path d="M 188,46 L 191,20 C 192,15.5 186,14 182,18 L 170,35 Z" fill="#221C18" stroke="#130F0C" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M 185,41 L 186,23 L 175,35 Z" fill="url(#grm_ear)"/>
+    <path d="M 134,53 C 134,36 148,28 169,31 C 188,34 198,48 194,64 C 190,79 175,87 156,83 C 139,79 133,67 134,53 Z" fill="url(#grm_fur)"/>
+    <g clip-path="url(#grm_hc)">
+      <path d="M 132,45 C 146,39 162,47 159,66 C 156,78 142,81 132,74 Z" fill="url(#grm_gin)" opacity="0.93"/>
+      <path d="M 164,30 C 169,36 170,44 168,49 C 163,47 160,39 161,31 Z" fill="url(#grm_ginL)" opacity="0.9"/>
+      <ellipse cx="174" cy="78" rx="10" ry="5" fill="url(#grm_cream)" opacity="0.9"/>
+    </g>
+    <path d="M 134,53 C 134,36 148,28 169,31 C 188,34 198,48 194,64 C 190,79 175,87 156,83 C 139,79 133,67 134,53 Z" fill="none" stroke="#130F0C" stroke-width="2"/>
+    <path d="M 151.4,56.4 Q 158.0,60.8 164.6,56.4" fill="none" stroke="#120E0C" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 152.6,55.8 Q 158.0,59.2 163.4,55.8" fill="none" stroke="#EBCAA0" stroke-width="1.0" stroke-linecap="round" opacity="0.65"/>
+    <ellipse cx="181" cy="57.8" rx="5.5" ry="3.8" fill="#B98D64" opacity="0.48"/>
+    <path d="M 175.0,57.4 Q 181.0,61.8 187.0,57.4" fill="none" stroke="#120E0C" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 176.2,56.8 Q 181.0,60.2 185.8,56.8" fill="none" stroke="#EBCAA0" stroke-width="1.0" stroke-linecap="round" opacity="0.65"/>
+    <path d="M 170,66 L 177,66.8 L 173,70.2 Z" fill="#231B18"/>
+    <path d="M 172,72 Q 178,86 184,83 Q 187,79 179,71 Z" fill="#E88B94" stroke="#9B4D56" stroke-width="0.9"/>
+  </g>
+</svg>
